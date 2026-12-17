@@ -1,7 +1,7 @@
 ---
 number: 14
 date: 2026-12-18
-headline: The cheapest way into Nigeria's FX market now costs 10 billion naira
+headline: Nigeria has opened foreign exchange dealing to fintechs that can afford it
 summary: The Central Bank of Nigeria split foreign exchange dealing into three tiers in a circular dated 2 December 2026, opening the lower two to payment companies and fintechs at minimum share capital of 20 billion naira and 10 billion naira, while barring brokerage and intermediation inside the market. Bokra, a Cairo fintech selling Sharia-compliant asset-backed investment products, raised a 7.4 million dollar pre-Series A led by Sawari Ventures and co-led by Ventures Platform, with Nigeria named as its first African market. The Federal Ministry of Communications, Innovation and Digital Economy is offering 100,000 fully funded Google Career Certificate scholarships through 3MTT from January 2027. GnuCash is free double-entry accounting software for personal and small-business books. Opera's State of the Mobile Web, Africa 2026 finds 45 percent of surveyed Opera Mini users running out of data daily.
 standfirst: Three tiers for foreign exchange dealers, with the lower two open to fintechs that can find the capital. An Egyptian fintech raising 7.4 million dollars with Nigeria first on its list. A hundred thousand funded Google certificates from January. Free double-entry accounting software. Plus the survey that finds nearly half of surveyed Opera Mini users running out of data every single day.
 lead: Five things worth knowing from the past week, from across technology, creativity and the future of work. Each one explained plainly, with a link if you want to go deeper.
